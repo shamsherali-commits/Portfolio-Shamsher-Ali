@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shamsher Ali — Trainer &amp; CX Specialist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            paper: '#FAF6EE',
+            ink: '#141312',
+            vermilion: '#FF4D2D',
+            lime: '#C8F34A',
+            cobalt: '#1E3AFF',
+          },
+          boxShadow: {
+            hard: '5px 5px 0px #141312',
+            hardSm: '3px 3px 0px #141312',
+            hardLg: '8px 8px 0px #141312',
+            hardLime: '6px 6px 0px #C8F34A',
+            hardVerm: '6px 6px 0px #FF4D2D',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF6EE;
+      color: #141312;
+      background-image: radial-gradient(rgba(20, 19, 18, 0.08) 1px, transparent 0);
+      background-size: 22px 22px;
+    }
+    .chapter-btn[aria-selected="true"] {
+      background-color: #C8F34A;
+      color: #141312;
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0px #141312;
+    }
+    .lab-tab[aria-selected="true"] {
+      background-color: #FF4D2D;
+      color: #FAF6EE;
+      transform: translate(-2px, -2px);
+      box-shadow: 4px 4px 0px #141312;
+    }
+    .stamp-tilt {
+      transform: rotate(-3deg);
+    }
+    .pitch-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .pitch-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 11px 11px 0px #141312;
+    }
+  </style>
+</head>
+<body class="font-sans selection:bg-lime selection:text-ink">
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 border-2 border-ink bg-ink text-paper px-4 py-3 shadow-hardSm font-mono text-xs">
+    <span class="inline-block w-2.5 h-2.5 bg-lime border border-ink"></span>
+    <span id="toast-text">Copied</span>
+  </div>
+
+  <!-- 1. Asymmetric Top Bar -->
+  <header class="sticky top-0 z-40 border-b-2 border-ink bg-paper/95 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <a href="#top" class="inline-flex items-center gap-2.5 group">
+          <span class="w-10 h-10 bg-vermilion text-paper border-2 border-ink shadow-hardSm font-display font-black text-base flex items-center justify-center group-hover:bg-lime group-hover:text-ink transition-colors">SA</span>
+          <div class="leading-none">
+            <span class="block font-display font-black text-lg tracking-tight">Shamsher Ali</span>
+            <span class="block font-mono text-[10px] uppercase tracking-widest text-ink/70 mt-0.5">CX Trainer &amp; Ops</span>
+          </div>
+        </a>
+        <div id="shift-pill" class="hidden sm:inline-flex items-center gap-2 border-2 border-ink bg-lime px-3 py-1 font-mono text-[11px] font-bold">
+          <span class="w-2 h-2 rounded-full bg-ink animate-pulse"></span>
+          <span id="shift-clock">PKT --:-- · US SHIFT</span>
+        </div>
+      </div>
+
+      <nav class="flex items-center gap-2 sm:gap-5 text-xs sm:text-sm font-bold">
+        <a href="#chapters" class="px-2 py-1 hover:bg-lime border-2 border-transparent hover:border-ink transition-all">Chapters</a>
+        <a href="#lab" class="px-2 py-1 hover:bg-vermilion hover:text-paper border-2 border-transparent hover:border-ink transition-all">Field Notes</a>
+        <a href="#contact" class="px-3.5 py-1.5 bg-cobalt text-paper border-2 border-ink shadow-hardSm hover:bg-ink transition-all">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. Editorial Split Hero -->
+  <main id="top">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:py-16">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+        <!-- Left Editorial Column -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="stamp-tilt inline-block border-2 border-ink bg-vermilion text-paper px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider shadow-hardSm">
+              ibex · 3+ Years Progression
+            </span>
+            <span class="inline-block border-2 border-ink bg-paper px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider">
+              Night-Shift US Ready
+            </span>
+          </div>
+
+          <h1 class="font-display font-black text-4xl sm:text-6xl xl:text-[4.35rem] leading-[0.98] tracking-tight text-ink">
+            I turn messy queues into <span class="bg-lime px-2 border-2 border-ink inline-block -rotate-1">confident teams.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-ink/85 leading-relaxed max-w-2xl font-medium">
+            I&rsquo;m <strong>Shamsher Ali</strong>—a Trainer &amp; Customer Experience Specialist who earned the coaching chair at <strong>ibex</strong> the hard way: through frontline customer service, billing, sales &amp; upselling, and technical support.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a href="mailto:shamsher.ali.writer@gmail.com" class="inline-flex items-center gap-2 px-5 py-3.5 bg-vermilion text-paper border-2 border-ink shadow-hard font-bold text-sm hover:bg-ink transition-all">
+              <span>Email Shamsher</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <a href="https://www.linkedin.com/in/shamsher-ali-405ab7390" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3.5 bg-paper text-ink border-2 border-ink shadow-hard font-bold text-sm hover:bg-lime transition-all">
+              <span>LinkedIn Profile</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <button type="button" onclick="copyEmail()" class="inline-flex items-center gap-2 px-4 py-3.5 bg-paper text-ink border-2 border-ink font-mono text-xs font-bold hover:bg-cobalt hover:text-paper transition-all">
+              shamsher.ali.writer@gmail.com
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Interactive Pitch Card -->
+        <div class="lg:col-span-5">
+          <div class="pitch-card border-2 border-ink bg-paper shadow-hardLg overflow-hidden">
+            <div class="bg-cobalt text-paper px-5 py-3.5 border-b-2 border-ink flex items-center justify-between">
+              <span class="font-mono text-xs font-bold uppercase tracking-widest">Pitch Card // ibex Ladder</span>
+              <span class="font-mono text-[11px] bg-lime text-ink px-2 py-0.5 border border-ink font-bold">ACTIVE</span>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-4">
+              <div class="flex items-baseline justify-between border-b-2 border-dashed border-ink/25 pb-3">
+                <div>
+                  <p class="font-mono text-[11px] uppercase text-ink/60">Current Seat</p>
+                  <p class="font-display font-black text-2xl text-ink">Trainer</p>
+                </div>
+                <span class="font-mono text-xs font-bold bg-vermilion text-paper px-2.5 py-1 border border-ink">6 PM+ PKT</span>
+              </div>
+
+              <!-- Interactive Rung Switcher -->
+              <div class="space-y-2" id="ladder-list">
+                <button type="button" data-rung="0" class="ladder-item w-full text-left px-3.5 py-2.5 border-2 border-ink bg-lime font-bold text-xs sm:text-sm flex items-center justify-between transition-all">
+                  <span>01. Trainer &amp; Onboarding Lead</span>
+                  <span class="font-mono text-[11px]">NOW</span>
+                </button>
+                <button type="button" data-rung="1" class="ladder-item w-full text-left px-3.5 py-2.5 border-2 border-ink bg-paper font-semibold text-xs sm:text-sm flex items-center justify-between hover:bg-paper/70 transition-all">
+                  <span>02. Sales &amp; Upselling Support</span>
+                  <span class="font-mono text-[11px]">OUTBOUND</span>
+                </button>
+                <button type="button" data-rung="2" class="ladder-item w-full text-left px-3.5 py-2.5 border-2 border-ink bg-paper font-semibold text-xs sm:text-sm flex items-center justify-between hover:bg-paper/70 transition-all">
+                  <span>03. Technical Support</span>
+                  <span class="font-mono text-[11px]">JIRA/CRM</span>
+                </button>
+                <button type="button" data-rung="3" class="ladder-item w-full text-left px-3.5 py-2.5 border-2 border-ink bg-paper font-semibold text-xs sm:text-sm flex items-center justify-between hover:bg-paper/70 transition-all">
+                  <span>04. Billing &amp; Customer Service</span>
+                  <span class="font-mono text-[11px]">FOUNDATION</span>
+                </button>
+              </div>
+
+              <div id="ladder-note" class="p-3.5 border-2 border-ink bg-ink text-paper font-mono text-xs leading-relaxed">
+                Turns real call-floor friction into crisp role-plays, SOPs, and faster new-hire ramp times.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Staggered KPI / Impact Strip -->
+    <section class="border-y-2 border-ink bg-ink text-paper py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="border-2 border-paper bg-paper text-ink p-5 shadow-hardLime lg:-translate-y-2">
+          <p class="font-mono text-xs uppercase font-bold text-vermilion">Tenure</p>
+          <p class="font-display font-black text-3xl mt-1">3+ Years</p>
+          <p class="text-xs font-medium text-ink/80 mt-1.5">Earned internal promotion path at ibex from queue specialist to trainer.</p>
+        </div>
+
+        <div class="border-2 border-paper bg-cobalt text-paper p-5 shadow-hardVerm lg:translate-y-2">
+          <p class="font-mono text-xs uppercase font-bold text-lime">Range</p>
+          <p class="font-display font-black text-3xl mt-1">5 Tracks</p>
+          <p class="text-xs font-medium text-paper/90 mt-1.5">Trainer, Sales &amp; Upselling, Technical Support, Billing, and Customer Service.</p>
+        </div>
+
+        <div class="border-2 border-paper bg-vermilion text-paper p-5 shadow-hardLime lg:-translate-y-1">
+          <p class="font-mono text-xs uppercase font-bold text-paper/90">Coverage</p>
+          <p class="font-display font-black text-3xl mt-1">Night Shift</p>
+          <p class="text-xs font-medium text-paper/95 mt-1.5">Built for US-market overlap, live cohorts, and high-stakes escalations.</p>
+        </div>
+
+        <div class="border-2 border-paper bg-lime text-ink p-5 shadow-hardVerm lg:translate-y-1">
+          <p class="font-mono text-xs uppercase font-bold text-ink/75">Stack</p>
+          <p class="font-display font-black text-2xl sm:text-3xl mt-1">CRM · Jira</p>
+          <p class="text-xs font-medium text-ink/85 mt-1.5">Microsoft Dynamics &amp; Microsoft 365 for tracking, QA notes, and decks.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Career Chapter Switcher -->
+    <section id="chapters" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-cobalt">Career Chapters</span>
+          <h2 class="font-display font-black text-3xl sm:text-5xl mt-1">How I coach what I&rsquo;ve lived.</h2>
+        </div>
+        <p class="text-sm text-ink/75 max-w-md font-medium">
+          Select a chapter to inspect the concrete coaching habits and operational takeaways I bring to remote teams.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-4 grid grid-cols-2 lg:grid-cols-1 gap-3" role="tablist" aria-label="Career chapters">
+          <button type="button" role="tab" aria-selected="true" data-chapter="trainer" class="chapter-btn text-left px-4 py-3.5 border-2 border-ink bg-paper font-bold text-sm transition-all">
+            <span class="block font-mono text-[10px] uppercase opacity-75">Chapter 01</span>
+            Trainer
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-chapter="sales" class="chapter-btn text-left px-4 py-3.5 border-2 border-ink bg-paper font-bold text-sm transition-all">
+            <span class="block font-mono text-[10px] uppercase opacity-75">Chapter 02</span>
+            Sales &amp; Upselling
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-chapter="tech" class="chapter-btn text-left px-4 py-3.5 border-2 border-ink bg-paper font-bold text-sm transition-all">
+            <span class="block font-mono text-[10px] uppercase opacity-75">Chapter 03</span>
+            Technical Support
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-chapter="billing" class="chapter-btn text-left px-4 py-3.5 border-2 border-ink bg-paper font-bold text-sm transition-all">
+            <span class="block font-mono text-[10px] uppercase opacity-75">Chapter 04</span>
+            Billing &amp; CS
+          </button>
+        </div>
+
+        <div class="lg:col-span-8 border-2 border-ink bg-paper shadow-hardLg p-6 sm:p-8" id="chapter-panel">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Field Notes / Work Samples Lab -->
+    <section id="lab" class="border-t-2 border-ink bg-[#F2EBDC] py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="inline-block bg-vermilion text-paper border-2 border-ink px-2.5 py-0.5 font-mono text-xs font-bold uppercase">NDA-Safe Mockups</span>
+            <h2 class="font-display font-black text-3xl sm:text-5xl mt-2">Field Notes Lab</h2>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="Work sample tabs">
+            <button type="button" role="tab" aria-selected="true" data-lab="deck" class="lab-tab px-4 py-2.5 border-2 border-ink bg-paper font-mono text-xs font-bold uppercase transition-all">
+              Onboarding Deck Outline
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-lab="sop" class="lab-tab px-4 py-2.5 border-2 border-ink bg-paper font-mono text-xs font-bold uppercase transition-all">
+              Escalation SOP
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-lab="rewrites" class="lab-tab px-4 py-2.5 border-2 border-ink bg-paper font-mono text-xs font-bold uppercase transition-all">
+              Before/After Rewrites
+            </button>
+          </div>
+        </div>
+
+        <div id="lab-stage" class="border-2 border-ink bg-paper shadow-hardLg p-6 sm:p-8">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Vibrant Contact Zone -->
+    <section id="contact" class="border-t-2 border-ink bg-cobalt text-paper py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 space-y-5">
+          <span class="inline-block bg-lime text-ink border-2 border-ink px-3 py-1 font-mono text-xs font-bold uppercase shadow-hardSm">Direct Line</span>
+          <h2 class="font-display font-black text-4xl sm:text-5xl leading-none">Let&rsquo;s build sharper CX teams.</h2>
+          <p class="text-paper/90 text-sm sm:text-base leading-relaxed">
+            Open to direct-hire remote roles in Customer Experience Training, Onboarding, Escalations, Sales Support, and Operations.
+          </p>
+
+          <div class="space-y-3 pt-1">
+            <div class="border-2 border-ink bg-paper text-ink p-4 shadow-hard flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <p class="font-mono text-[10px] uppercase text-ink/60 font-bold">Email</p>
+                <a href="mailto:shamsher.ali.writer@gmail.com" class="font-mono text-xs sm:text-sm font-bold truncate block hover:text-vermilion">shamsher.ali.writer@gmail.com</a>
+              </div>
+              <button type="button" onclick="copyEmail()" class="shrink-0 px-3 py-2 bg-lime border-2 border-ink font-mono text-xs font-bold hover:bg-vermilion hover:text-paper transition-colors">
+                Copy
+              </button>
+            </div>
+
+            <a href="https://www.linkedin.com/in/shamsher-ali-405ab7390" target="_blank" rel="noopener noreferrer" class="border-2 border-ink bg-vermilion text-paper p-4 shadow-hard flex items-center justify-between gap-3 hover:bg-ink transition-colors">
+              <div class="min-w-0">
+                <p class="font-mono text-[10px] uppercase text-paper/80 font-bold">LinkedIn</p>
+                <p class="font-mono text-xs sm:text-sm font-bold truncate">linkedin.com/in/shamsher-ali-405ab7390</p>
+              </div>
+              <span class="font-mono text-lg font-bold">&#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 border-2 border-ink bg-paper text-ink p-6 sm:p-8 shadow-hardLime">
+          <h3 class="font-display font-black text-2xl">Send an Inquiry</h3>
+          <p class="font-mono text-xs text-ink/70 mt-1">Role details, cohort size, or shift window.</p>
+
+          <form id="inquiry-form" class="mt-5 space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inq-name" class="block font-mono text-xs font-bold uppercase mb-1.5">Your Name</label>
+                <input id="inq-name" type="text" required placeholder="Jordan Taylor" class="w-full px-3.5 py-2.5 border-2 border-ink bg-paper text-sm font-medium focus:outline-none focus:bg-lime/30" />
+              </div>
+              <div>
+                <label for="inq-email" class="block font-mono text-xs font-bold uppercase mb-1.5">Your Email</label>
+                <input id="inq-email" type="email" required placeholder="jordan@company.com" class="w-full px-3.5 py-2.5 border-2 border-ink bg-paper text-sm font-medium focus:outline-none focus:bg-lime/30" />
+              </div>
+            </div>
+            <div>
+              <label for="inq-msg" class="block font-mono text-xs font-bold uppercase mb-1.5">Message</label>
+              <textarea id="inq-msg" rows="4" required placeholder="Tell me about the team, timezone, and what you're looking to improve..." class="w-full px-3.5 py-2.5 border-2 border-ink bg-paper text-sm font-medium focus:outline-none focus:bg-lime/30 resize-none"></textarea>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="submit" class="px-6 py-3 bg-ink text-paper border-2 border-ink shadow-hardSm font-bold text-sm hover:bg-vermilion transition-colors">
+                Send Inquiry
+              </button>
+              <a href="mailto:shamsher.ali.writer@gmail.com" class="font-mono text-xs font-bold underline underline-offset-4 hover:text-cobalt">
+                Or open mail client directly
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Minimal Colophon Footer -->
+  <footer class="border-t-2 border-ink bg-ink text-paper py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-xs">
+      <p class="font-bold">Shamsher Ali</p>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="mailto:shamsher.ali.writer@gmail.com" class="hover:text-lime transition-colors">shamsher.ali.writer@gmail.com</a>
+        <span class="text-paper/40">/</span>
+        <a href="https://www.linkedin.com/in/shamsher-ali-405ab7390" target="_blank" rel="noopener noreferrer" class="hover:text-vermilion transition-colors">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Live PKT + US-Shift status indicator
+    function updateShiftClock() {
+      const now = new Date();
+      const pkt = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Karachi',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false,
+      }).format(now);
+      const el = document.getElementById('shift-clock');
+      if (el) el.textContent = `PKT ${pkt} · US SHIFT READY`;
+    }
+    updateShiftClock();
+    setInterval(updateShiftClock, 30000);
+
+    // Toast helper (no alert())
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-text').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    // Copy email helper
+    function copyEmail() {
+      const email = 'shamsher.ali.writer@gmail.com';
+      const ta = document.createElement('textarea');
+      ta.value = email;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied shamsher.ali.writer@gmail.com');
+      } catch (_) {
+        showToast(email);
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Interactive Pitch Card ladder
+    const ladderNotes = [
+      'Turns real call-floor friction into crisp role-plays, SOPs, and faster new-hire ramp times.',
+      'Coaches consultative upselling and outbound pacing without tanking trust or CSAT.',
+      'Trains agents to isolate symptoms, log reproducible Jira bugs, and protect escalation SLAs.',
+      'Builds calm invoice walkthroughs, accurate CRM notes, and first-contact de-escalation habits.'
+    ];
+    document.querySelectorAll('.ladder-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.ladder-item').forEach((b) => {
+          b.classList.remove('bg-lime', 'font-bold');
+          b.classList.add('bg-paper', 'font-semibold');
+        });
+        btn.classList.remove('bg-paper', 'font-semibold');
+        btn.classList.add('bg-lime', 'font-bold');
+        const idx = Number(btn.dataset.rung);
+        document.getElementById('ladder-note').textContent = ladderNotes[idx] || ladderNotes[0];
+      });
+    });
+
+    // Career Chapter Switcher
+    const chapters = {
+      trainer: {
+        tag: 'Coaching & Enablement',
+        title: 'Trainer — ibex',
+        takeaway: 'Cuts ramp-up confusion by pairing 10-minute CRM drills with live objection calibrations instead of slide-reading.',
+        points: [
+          'Leads cohort onboarding across billing accuracy, troubleshooting flow, and tone control.',
+          'Runs side-by-side QA calibration huddles so supervisors and agents share one rubric.',
+          'Maintains living cheat sheets in Microsoft 365 whenever workflows or policies shift.'
+        ],
+        badgeColor: 'bg-lime text-ink'
+      },
+      sales: {
+        tag: 'Revenue & Retention',
+        title: 'Sales & Upselling Support',
+        takeaway: 'Teaches reps to spot upgrade triggers naturally at the end of a resolved call—never forcing a script.',
+        points: [
+          'Sustained high-volume outbound calling discipline with clean disposition logging.',
+          'Paired value-framing with retention saves during renewal and plan-change conversations.',
+          'Tracked objection patterns to update discovery prompts.'
+        ],
+        badgeColor: 'bg-vermilion text-paper'
+      },
+      tech: {
+        tag: 'Diagnostics & Escalations',
+        title: 'Technical Support',
+        takeaway: 'Eliminates Tier-2 ping-pong by enforcing evidence-first Jira tickets before handoff.',
+        points: [
+          'Guided non-technical callers through step-by-step isolation without jargon.',
+          'Standardized reproduction steps, timestamps, and CRM cross-links.',
+          'Flagged recurring defects early to reduce repeat contact volume.'
+        ],
+        badgeColor: 'bg-cobalt text-paper'
+      },
+      billing: {
+        tag: 'Trust & Accuracy',
+        title: 'Billing & Customer Service',
+        takeaway: 'Protects account loyalty on disputed charges through plain-English math and zero defensiveness.',
+        points: [
+          'Walked customers line-by-line through invoices, credits, and refund timelines.',
+          'Balanced fast handle times with thorough CRM and Microsoft Dynamics notes.',
+          'Built the empathy baseline that anchors every training session I run.'
+        ],
+        badgeColor: 'bg-ink text-paper'
+      }
+    };
+
+    function renderChapter(key) {
+      const c = chapters[key] || chapters.trainer;
+      document.getElementById('chapter-panel').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b-2 border-ink">
+          <div>
+            <span class="inline-block border-2 border-ink px-2.5 py-0.5 font-mono text-xs font-bold uppercase ${c.badgeColor}">${c.tag}</span>
+            <h3 class="font-display font-black text-2xl sm:text-3xl mt-2">${c.title}</h3>
+          </div>
+        </div>
+        <p class="mt-4 text-base font-bold text-ink leading-snug">${c.takeaway}</p>
+        <ul class="mt-5 space-y-3">
+          ${c.points.map((p) => `
+            <li class="flex items-start gap-3 text-sm sm:text-base text-ink/85">
+              <span class="mt-1.5 w-3 h-3 bg-vermilion border-2 border-ink shrink-0"></span>
+              <span>${p}</span>
+            </li>
+          `).join('')}
+        </ul>
+      `;
+    }
+
+    document.querySelectorAll('.chapter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.chapter-btn').forEach((b) => b.setAttribute('aria-selected', 'false'));
+        btn.setAttribute('aria-selected', 'true');
+        renderChapter(btn.dataset.chapter);
+      });
+    });
+
+    // Field Notes Lab Tabs
+    const labSamples = {
+      deck: `
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b-2 border-ink">
+          <h3 class="font-display font-black text-2xl">60-Min Onboarding Deck: Call-to-CRM Discipline</h3>
+          <span class="font-mono text-xs font-bold bg-lime border-2 border-ink px-2.5 py-1">MOCK COHORT MODULE</span>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-5">
+          <div class="border-2 border-ink p-4 bg-[#FAF6EE]">
+            <p class="font-mono text-xs font-bold text-vermilion">01 · 10 MIN</p>
+            <p class="font-bold mt-1">Opening &amp; Anchor</p>
+            <p class="text-xs text-ink/80 mt-1">Confirm name, goal, and billing/tech context in under 25 seconds.</p>
+          </div>
+          <div class="border-2 border-ink p-4 bg-[#FAF6EE]">
+            <p class="font-mono text-xs font-bold text-cobalt">02 · 15 MIN</p>
+            <p class="font-bold mt-1">Live Sandbox Drill</p>
+            <p class="text-xs text-ink/80 mt-1">Navigate CRM + Dynamics tabs while keeping caller tone steady.</p>
+          </div>
+          <div class="border-2 border-ink p-4 bg-[#FAF6EE]">
+            <p class="font-mono text-xs font-bold text-ink">03 · 20 MIN</p>
+            <p class="font-bold mt-1">Escalation Gate</p>
+            <p class="text-xs text-ink/80 mt-1">Decide what stays Tier 1 vs. what earns a Jira bug ticket.</p>
+          </div>
+          <div class="border-2 border-ink p-4 bg-[#FAF6EE]">
+            <p class="font-mono text-xs font-bold text-vermilion">04 · 15 MIN</p>
+            <p class="font-bold mt-1">Wrap &amp; Upsell Cue</p>
+            <p class="text-xs text-ink/80 mt-1">Write 3-line summary notes and spot relevant add-ons.</p>
+          </div>
+        </div>
+      `,
+      sop: `
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b-2 border-ink">
+          <h3 class="font-display font-black text-2xl">Escalation SOP: Jira + CRM Handoff</h3>
+          <span class="font-mono text-xs font-bold bg-cobalt text-paper border-2 border-ink px-2.5 py-1">1-PAGE RUNBOOK</span>
+        </div>
+        <ol class="mt-5 space-y-3 text-sm sm:text-base">
+          <li class="border-2 border-ink p-3.5 bg-[#FAF6EE]"><strong class="font-mono text-vermilion">STEP 1:</strong> Verify account ID, plan tier, and prior 24h tickets before placing hold.</li>
+          <li class="border-2 border-ink p-3.5 bg-[#FAF6EE]"><strong class="font-mono text-cobalt">STEP 2:</strong> Capture exact error string, browser/device, and 2 completed isolation steps.</li>
+          <li class="border-2 border-ink p-3.5 bg-[#FAF6EE]"><strong class="font-mono text-ink">STEP 3:</strong> Open Jira issue with <span class="font-mono bg-lime px-1.5 py-0.5 border border-ink text-xs">[SEV] Area - Symptom</span> and paste CRM case link.</li>
+          <li class="border-2 border-ink p-3.5 bg-[#FAF6EE]"><strong class="font-mono text-vermilion">STEP 4:</strong> Set explicit callback/email SLA and schedule follow-up reminder.</li>
+        </ol>
+      `,
+      rewrites: `
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b-2 border-ink">
+          <h3 class="font-display font-black text-2xl">Anonymized Ticket Rewrites</h3>
+          <span class="font-mono text-xs font-bold bg-vermilion text-paper border-2 border-ink px-2.5 py-1">BEFORE / AFTER</span>
+        </div>
+        <div class="grid md:grid-cols-2 gap-5 mt-5">
+          <div class="border-2 border-ink p-4 bg-paper">
+            <p class="font-mono text-xs font-bold uppercase text-vermilion">Before (Defensive / Vague)</p>
+            <p class="mt-2 text-sm text-ink/80 italic">&ldquo;Per billing policy renewals are automatic. Please check your account and wait for engineering to look at the ticket.&rdquo;</p>
+          </div>
+          <div class="border-2 border-ink p-4 bg-lime/40">
+            <p class="font-mono text-xs font-bold uppercase text-cobalt">After (Clear Ownership)</p>
+            <p class="mt-2 text-sm text-ink font-medium">&ldquo;I see why that renewal caught you off guard. I&rsquo;ve paused future auto-billing, submitted your refund review (3&ndash;5 business days), and attached your screenshot to Jira #402 for a direct fix.&rdquo;</p>
+          </div>
+        </div>
+      `
+    };
+
+    function renderLab(key) {
+      document.getElementById('lab-stage').innerHTML = labSamples[key] || labSamples.deck;
+    }
+
+    document.querySelectorAll('.lab-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.lab-tab').forEach((b) => b.setAttribute('aria-selected', 'false'));
+        btn.setAttribute('aria-selected', 'true');
+        renderLab(btn.dataset.lab);
+      });
+    });
+
+    // Inquiry form handler
+    document.getElementById('inquiry-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      showToast('Inquiry drafted. Email shamsher.ali.writer@gmail.com for direct reply.');
+      e.target.reset();
+    });
+
+    // Initial renders
+    renderChapter('trainer');
+    renderLab('deck');
+  </script>
+</body>
+</html>
